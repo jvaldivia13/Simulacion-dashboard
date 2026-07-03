@@ -1,0 +1,22 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Salidas generadas (se recrean con main.py / scenario_runner.py)
+data/output/*.csv
+data/output/*.xlsx
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Configuración de editores / sistema
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+# ==========================================================
+# Dependencias completas del proyecto simulacion-dashboard-suite
+# Instalar con:
+#   python -m pip install -r requirements.txt
+# ==========================================================
+
+# --- Núcleo de simulación y datos ---
+simpy>=4.0
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+openpyxl>=3.1          # exportar a Excel (.xlsx)
+
+# --- Dashboards ---
+streamlit>=1.30        # Hospital
+dash>=2.14             # Banco
+plotly>=5.18           # Gráficos para Dash y NiceGUI
+gradio>=4.0            # Inventario
+panel>=1.3             # Call center
+hvplot>=0.9            # Gráficos para Panel
+nicegui>=1.4           # Tráfico
+
+# --- Laboratorio interactivo ---
+notebook>=7.0
+ipywidgets>=8.0
